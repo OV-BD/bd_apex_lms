@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Primary Palette */
+  --baires-orange: #F25A29;
+  --midnight-black: #1A1A1A;
+  --pure-white: #FFFFFF;
+  
+  /* Secondary & Functional Palette */
+  --slate-grey: #4D4D4D;
+  --tech-blue: #5B9BD5;
+  --soft-blush: #F9F3F0;
+  --success-green: #1B8B67;
+  
+  /* Typography */
+  --font-primary: 'Montserrat', 'Poppins', sans-serif;
+  
+  /* Layout */
+  --sidebar-width: 280px;
+  --header-height: 70px;
+  
+  /* Transitions */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--pure-white);
+  color: var(--midnight-black);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--midnight-black);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+/* Signature Style: H1 ends with a colored period */
+h1::after {
+  content: '.';
+  color: var(--baires-orange);
+}
+
+h2, h3 {
+  font-weight: 600;
+}
+
+p {
+  color: var(--slate-grey);
+  margin-bottom: 1rem;
+}
+
+/* Eyebrow / Label */
+.label-eyebrow {
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+  color: var(--slate-grey);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-family: var(--font-primary);
+  transition: var(--transition-smooth);
+}
+
+.btn-primary {
+  background-color: var(--baires-orange);
+  color: var(--pure-white);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(242, 90, 41, 0.3);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid var(--midnight-black);
+  color: var(--midnight-black);
+}
+
+.btn-secondary:hover {
+  background-color: var(--midnight-black);
+  color: var(--pure-white);
+}
+
+/* Icons Style */
+.icon-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--soft-blush);
+  color: var(--slate-grey);
+}
+
+.icon-container svg {
+  stroke-width: 2px;
+}
+
+.icon-fill-orange {
+  fill: var(--baires-orange);
+}
+
+.icon-fill-blue {
+  fill: var(--tech-blue);
+}
